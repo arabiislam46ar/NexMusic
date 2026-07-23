@@ -1,0 +1,7 @@
+Package: nexmusic
+Version: VERSION
+Section: sound
+Priority: optional
+Architecture: amd64
+Maintainer: NexMusic <noreply@nexmusic.app>
+Description: NexMusic Desktop - Music player
